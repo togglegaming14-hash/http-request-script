@@ -1,3 +1,4 @@
 import requests
-url = requests.get('https://httpbin.org/get')
-print(url.status_code)
+url = input("Enter the URL to check: ")
+response = requests.get(url)
+print(response.status_code)
